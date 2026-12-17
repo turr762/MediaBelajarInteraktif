@@ -1,0 +1,9 @@
+.git
+.env
+.env.*
+!.env.example
+*.pdf
+*.zip
+skill.md
+tests
+README.md

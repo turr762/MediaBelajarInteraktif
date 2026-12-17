@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: koderasa-python-smk
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health.php
+    envVars:
+      - key: API_GEMINI_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: APP_ENV
+        value: production
+      - key: HINT_RATE_LIMIT_MAX
+        value: "8"
+      - key: HINT_RATE_LIMIT_WINDOW
+        value: "60"
